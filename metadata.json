@@ -1,0 +1,6 @@
+{
+  "name": "Kisah Kita",
+  "description": "Interactive romantic landing page telling the beautiful love story of Francisco and Aurel in an anime-inspired design with falling rose petals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
